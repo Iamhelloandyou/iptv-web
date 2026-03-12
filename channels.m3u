@@ -1,0 +1,53 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/iptv/epg/visiontv.xml"
+
+# === CGTN 国际频道 ===
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/200px-CGTN.svg.png" group-title="新闻",CGTN 中文
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="CGTNDoc.cn" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="纪录片",CGTN 纪录
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="CGTNArabic.cn" tvg-name="CGTN Arabic" tvg-logo="" group-title="新闻",CGTN 阿语
+https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Español" tvg-logo="" group-title="新闻",CGTN 西语
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNEurope.cn" tvg-name="CGTN Europe" tvg-logo="" group-title="新闻",CGTN 欧洲
+https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/cgtneurope.m3u8
+
+#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN Français" tvg-logo="" group-title="新闻",CGTN 法语
+https://francais-livews.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNRussian.cn" tvg-name="CGTN Русский" tvg-logo="" group-title="新闻",CGTN 俄语
+https://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn" tvg-name="CGTN Global Biz" tvg-logo="" group-title="财经",CGTN 财经
+https://amg01314-amg01314c6-distrotv-us-10220.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnglobalbiz-distrotvus/playlist.m3u8
+
+# === CCTV 国际版 ===
+#EXTINF:-1 tvg-id="CCTV4America.cn" tvg-name="CCTV-4 America" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="中文",CCTV-4 美洲
+https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
+
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 Europe" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="中文",CCTV-4 欧洲
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CCTV15.cn" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="音乐",CCTV-15 音乐
+https://live.cgtn.com/TV1005_SG_720p/index.m3u8
+
+# === 其他中文频道 ===
+#EXTINF:-1 tvg-id="ChinaTravel.cn" tvg-name="China Travel" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="旅游",中国旅游
+https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveringChina.cn" tvg-name="Discovering China" tvg-logo="https://i.imgur.com/wr2bLaA.png" group-title="纪录片",探索中国
+https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ABNChina.us" tvg-name="ABN China" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="宗教",ABN 中文
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+
+#EXTINF:-1 tvg-id="FTVTaiwan.tw" tvg-name="FTV Taiwan" tvg-logo="https://i.imgur.com/p108I5g.png" group-title="新闻",民視台灣台
+https://6d0ab48905a645.https://d2e1o4n8u5l1c4.cloudfront.net/v2/AAM_WH_m3u8_e3181bf73d0fc31d3dc4e6c6a0c8ac1c/playlist.m3u8
+
+# === 备用全量源 ===
+#EXTINF:-1 tvg-id="FULL.m3u" tvg-name="全量IPTV源" tvg-logo="" group-title="备用",全量源 (iptv-org)
+https://iptv-org.github.io/iptv/index.m3u
